@@ -1,0 +1,6 @@
+{
+  "name": "Helix Smash",
+  "description": "2.5D arcade tower smasher starring a diving superhero seen from behind who breaks through rotating cylindrical platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "380754120490",
+    "project_id": "my-application-4a80c",
+    "storage_bucket": "my-application-4a80c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380754120490:android:67cdbcbf05dd7050a79853",
+        "android_client_info": {
+          "package_name": "com.cherif.helixsmash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWRJZQuUgRbuXopGT69b3TBUqgB1DbyFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
